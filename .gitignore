@@ -1,0 +1,15 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local development and backup files
+chatbot_backup.py
+test.py
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and API credentials
+.env
+.env.*
